@@ -37,10 +37,7 @@ Django sigue una arquitectura **MTV (Model - Template - View)**, que es similar 
 
 ## 📷 Diagrama MTV
 
-👉 Aquí puedes insertar un diagrama de la arquitectura:  
-
-![Django MTV Architecture](ruta/a/tu/imagen.png)
-
+<img width="850" height="368" alt="image" src="https://github.com/user-attachments/assets/49d202ef-b3fc-4712-b377-6c0e99b0e27c" />
 ---
 
 ## 📌 Comparación MTV vs MVC
