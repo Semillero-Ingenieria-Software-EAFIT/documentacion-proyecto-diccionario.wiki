@@ -18,21 +18,18 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 ## 📌 Reglas para Modelos (`models.py`)  
 - ✅ Cada tabla debe tener un modelo correspondiente.  
 - ✅ Incluir un docstring con la descripción del modelo y sus campos.  
-- ✅ Definir relaciones explícitas (`ForeignKey`, `OneToOneField`, `ManyToManyField`).  
-- ✅ Usar `Meta` para definir `ordering`, `db_table` si es necesario, y `verbose_name`.  
+- ✅ Definir relaciones explícitas (`ForeignKey`, `OneToOneField`, `ManyToManyField`).
 - ✅ Implementar `__str__` para mejorar la legibilidad.  
-- ❌ No poner lógica de negocio pesada aquí, solo validaciones de datos y métodos relacionados.  
-- ✅ Usar **Managers** personalizados para consultas más complejas.  
+- ❌ No poner lógica de negocio pesada aquí, solo validaciones de datos y métodos relacionados.
 
 ---
 
 ## 📌 Reglas para Templates (`templates/`)  
 - ✅ Todas las vistas deben estar en formato **Django Templates** (`.html`).  
 - ✅ Cada template debe extender de `base.html` o del layout general del proyecto.  
-- ❌ Nunca abrir y cerrar Python dentro de templates; usar sintaxis Django (`{{ }}`, `{% for %}`, etc.).  
+- ✅ Usar sintaxis Django (`{{ }}`, `{% for %}`, etc.).  
 - ✅ Evitar lógica compleja en los templates; esta debe resolverse en las views o tags/filters.  
-- ✅ Organizar templates en carpetas por aplicación (ejemplo: `users/index.html`).  
-- ❌ No tener textos quemados, usar `i18n` (`{% trans %}` o `gettext_lazy`).  
+- ✅ Organizar templates en carpetas por aplicación (ejemplo: `users/index.html`).
 
 ---
 
@@ -46,7 +43,7 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 
 ## 📌 Reglas Generales  
 - ✅ Usar **migraciones** (`makemigrations`, `migrate`) para cualquier cambio en la base de datos.  
-- ✅ Usar **black** o **ruff** para formatear el código antes de hacer *commit*.  
+- ✅ Usar **black** para formatear el código antes de hacer *commit*.  
 - ✅ Todo código debe ser revisado mediante *pull requests* antes de fusionarse con `main`.  
 - ✅ Usar inglés en nombres de clases, métodos, variables, migraciones y templates.  
 - ✅ Manejar configuración sensible con `.env` y `django-environ`, nunca hardcodear secretos en el código.  
