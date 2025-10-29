@@ -8,4 +8,4 @@ Dejar las cosas para última hora. No responder en los chats. Realizar push sin 
 
 - ¿Qué debemos comenzar a hacer?
 
-El equipo de Arquitectura debe empezar a ver el tema del despliegue (investigar). Que haya mayor participación. Tener una comunicación más directa entre equipos (por el chat general del semillero). Tener mayor cohesión. DISCORD. GitHub Actions.
+El equipo de Arquitectura debe empezar a ver el tema del despliegue (investigar). Que haya mayor participación. Tener una comunicación más directa entre equipos (por el chat general del semillero). Tener mayor cohesión. DISCORD. GitHub Actions. **Requisitos por equipo**.
